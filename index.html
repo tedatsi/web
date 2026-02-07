@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meri 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#ff758c,#ff7eb3);
+  color:#fff;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+h1{
+  font-family:'Great Vibes',cursive;
+  font-size:3.5rem;
+}
+a{
+  display:inline-block;
+  margin-top:30px;
+  padding:14px 30px;
+  background:#fff;
+  color:#ff2f68;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:600;
+}
+</style>
+</head>
+<script>
+if (!sessionStorage.getItem("started")) {
+  window.location.href = "index.html";
+}
+</script>
+<body>
+
+<div>
+  <h1>Meri 💕</h1>
+  <p>I made something special just for you.</p>
+  <a href="video.html" onclick="goNext()">Continue 💖</a>
+  <script>
+function goNext() {
+  sessionStorage.setItem("flow", "allowed");
+}
+</script> 
+</div>
+<script>
+sessionStorage.setItem("flow", "start");
+</script>
+
+</body>
+
+</html>
